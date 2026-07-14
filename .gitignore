@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+node_modules/
+**/node_modules/
+outputs/
+.superpowers/
+/docs/
+models/*
+!models/.gitkeep
+*.log
+outputs/
+
+**/.DS_Store
